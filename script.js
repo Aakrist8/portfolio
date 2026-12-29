@@ -316,7 +316,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const portfolioForm = document.getElementById('portfolio-form');
   const formStatus = document.getElementById('form-status');
   const submitButton = document.getElementById('form-submit');
-  const CONTACT_EMAIL = 'baniyaaakrist6@gmail.com';
+  const CONTACT_EMAIL = 'aakrist977@gmail.com';
 
   function setFormStatus(message, state, fallbackHref) {
     if (!formStatus) return;
