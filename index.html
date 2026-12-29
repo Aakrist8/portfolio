@@ -8,6 +8,7 @@
   <meta name="author" content="Aakrist Baniya" />
   <meta name="theme-color" content="#F7F5F0" />
   <meta name="google-site-verification" content="i9r5xXyzgBizqkKmlQNNtH27onqszTuttCaNPOOl9r4" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://aakristbaniya.com.np/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
@@ -41,25 +42,47 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Aakrist Baniya",
-    "url": "https://aakristbaniya.com.np/",
-    "image": "https://aakristbaniya.com.np/image1.jpg",
-    "jobTitle": "Software Developer",
-    "description": "Software Engineering student and Software Developer from Pokhara, Nepal, building practical and user-friendly digital solutions.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Pokhara",
-      "addressCountry": "NP"
-    },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Gandaki College of Engineering and Science"
-    },
-    "sameAs": [
-      "https://github.com/Aakrist8",
-      "https://www.linkedin.com/in/aakrist-baniya-1a07a13a5/",
-      "https://www.instagram.com/not_aakrist/"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://aakristbaniya.com.np/#website",
+        "url": "https://aakristbaniya.com.np/",
+        "name": "Aakrist Baniya — Portfolio",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://aakristbaniya.com.np/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://aakristbaniya.com.np/#webpage",
+        "url": "https://aakristbaniya.com.np/",
+        "name": "Aakrist Baniya — Software Developer & Software Engineering Student",
+        "isPartOf": { "@id": "https://aakristbaniya.com.np/#website" },
+        "mainEntity": { "@id": "https://aakristbaniya.com.np/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aakristbaniya.com.np/#person",
+        "name": "Aakrist Baniya",
+        "url": "https://aakristbaniya.com.np/",
+        "image": "https://aakristbaniya.com.np/image1.jpg",
+        "jobTitle": "Software Developer",
+        "description": "Software Engineering student and Software Developer from Pokhara, Nepal, building practical and user-friendly digital solutions.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pokhara",
+          "addressCountry": "NP"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Gandaki College of Engineering and Science"
+        },
+        "knowsAbout": ["Flutter", "Dart", "JavaScript", "Java", "C++", "SQL", "Software Development"],
+        "sameAs": [
+          "https://github.com/Aakrist8",
+          "https://www.linkedin.com/in/aakrist-baniya-1a07a13a5/",
+          "https://www.instagram.com/not_aakrist/"
+        ]
+      }
     ]
   }
   </script>
@@ -159,11 +182,11 @@
 
     <section id="about">
       <div class="container">
-        <h2 class="section-heading fade-in-element">About Me</h2>
+        <h2 class="section-heading fade-in-element">About Aakrist Baniya</h2>
         <div class="about-grid">
           <div class="about-text fade-in-element">
             <p>
-              I'm a Software Engineering student passionate about building practical and user-friendly digital solutions. I enjoy working with technologies like Flutter, JavaScript, Java, C++, and SQL, and I'm always exploring new ideas through personal projects. I'm focused on continuously improving my skills and turning ideas into useful applications.
+              I'm Aakrist Baniya, a Software Engineering student passionate about building practical and user-friendly digital solutions. I enjoy working with technologies like Flutter, JavaScript, Java, C++, and SQL, and I'm always exploring new ideas through personal projects. I'm focused on continuously improving my skills and turning ideas into useful applications.
             </p>
           </div>
           <div class="about-highlights fade-in-element">
