@@ -1,23 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aakrist Baniya — Software Developer &amp; Software Engineering Student</title>
   <meta name="description" content="Portfolio of Aakrist Baniya, a Software Engineering student and Software Developer from Pokhara, Nepal, showcasing projects, technical skills, and software development work." />
+  <meta name="author" content="Aakrist Baniya" />
+  <meta name="theme-color" content="#F7F5F0" />
+  <link rel="canonical" href="https://aakrist8.github.io/portfolio/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Aakrist Baniya — Portfolio" />
+  <meta property="og:title" content="Aakrist Baniya — Software Developer &amp; Software Engineering Student" />
+  <meta property="og:description" content="Software Engineering student and Software Developer from Pokhara, Nepal. Building practical ideas into useful digital experiences with Flutter, JavaScript, Java, C++, and SQL." />
+  <meta property="og:url" content="https://aakrist8.github.io/portfolio/" />
+  <meta property="og:image" content="https://aakrist8.github.io/portfolio/image1.jpg" />
+  <meta property="og:image:alt" content="Aakrist Baniya in a red blazer beside an illuminated fountain at night" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aakrist Baniya — Software Developer &amp; Software Engineering Student" />
+  <meta name="twitter:description" content="Software Engineering student and Software Developer from Pokhara, Nepal. Flutter, JavaScript, Java, C++, and SQL projects." />
+  <meta name="twitter:image" content="https://aakrist8.github.io/portfolio/image1.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+  <link rel="preload" as="image" href="image1.jpg" fetchpriority="high" />
   <link rel="stylesheet" href="style.css" />
+
+  <script>
+    // Swaps the no-js class as early as possible so reveal animations only
+    // hide content when JavaScript is actually available.
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aakrist Baniya",
+    "url": "https://aakrist8.github.io/portfolio/",
+    "image": "https://aakrist8.github.io/portfolio/image1.jpg",
+    "jobTitle": "Software Developer",
+    "description": "Software Engineering student and Software Developer from Pokhara, Nepal, building practical and user-friendly digital solutions.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pokhara",
+      "addressCountry": "NP"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Gandaki College of Engineering and Science"
+    },
+    "sameAs": [
+      "https://github.com/Aakrist8",
+      "https://www.linkedin.com/in/aakrist-baniya-1a07a13a5/",
+      "https://www.instagram.com/not_aakrist/"
+    ]
+  }
+  </script>
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <nav class="navbar" aria-label="Main Navigation">
     <div class="nav-container">
-      <a href="#" class="logo">Aakrist Baniya</a>
-      <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+      <a href="#home" class="logo">Aakrist Baniya</a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="nav-menu">
         <span></span>
         <span></span>
         <span></span>
@@ -33,301 +86,481 @@
     </div>
   </nav>
 
-  <section id="home" class="hero">
-    <div class="container">
-      <div class="hero-grid">
-        <div class="hero-content fade-in-element">
-          <span class="eyebrow">SOFTWARE DEVELOPER • SOFTWARE ENGINEERING STUDENT</span>
-          <h1 class="hero-heading">Building practical ideas into <span>useful digital experiences.</span></h1>
-          <p class="hero-description">
-            I'm Aakrist Baniya, a Software Engineering student passionate about building practical and user-friendly digital solutions. I enjoy working with technologies like Flutter, JavaScript, Java, C++, and SQL, and I'm always exploring new ideas through personal projects. I'm focused on continuously improving my skills and turning ideas into useful applications.
-          </p>
-          <div class="hero-location">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            <span>Pokhara, Nepal</span>
-          </div>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">View My Projects</a>
-            <a href="#contact" class="btn btn-secondary">Let's Connect</a>
-          </div>
-        </div>
-        <div class="hero-photo-area fade-in-element">
-  <div class="photo-container" id="photo-container">
-  <img
-    id="carousel-img"
-    src="image1.jpg"
-    alt="Aakrist Baniya"
-    class="carousel-image"
-  />
+  <main id="main-content" tabindex="-1">
 
-  <div class="carousel-dots" id="carousel-dots">
-    <button type="button" class="dot active" aria-label="Show photo 1"></button>
-    <button type="button" class="dot" aria-label="Show photo 2"></button>
-    <button type="button" class="dot" aria-label="Show photo 3"></button>
-  </div>
-</div>
-
-
-</div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="container">
-      <h2 class="section-heading fade-in-element">About Me</h2>
-      <div class="about-grid">
-        <div class="about-text fade-in-element">
-          <p>
-            I'm a Software Engineering student passionate about building practical and user-friendly digital solutions. I enjoy working with technologies like Flutter, JavaScript, Java, C++, and SQL, and I'm always exploring new ideas through personal projects. I'm focused on continuously improving my skills and turning ideas into useful applications.
-          </p>
-        </div>
-        <div class="about-highlights fade-in-element">
-          <div class="highlight-card">
-            <div class="highlight-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content fade-in-element">
+            <span class="eyebrow">SOFTWARE DEVELOPER • SOFTWARE ENGINEERING STUDENT</span>
+            <h1 class="hero-heading">Building practical ideas into <span>useful digital experiences.</span></h1>
+            <p class="hero-description">
+              I'm Aakrist Baniya, a Software Engineering student from Pokhara who enjoys turning ideas into working, user-friendly applications — from Flutter apps and Java systems to web experiments.
+            </p>
+            <div class="hero-location">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Pokhara, Nepal</span>
             </div>
-            <div class="highlight-info">
-              <h4>Software Engineering Student</h4>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">View My Projects</a>
+              <a href="#contact" class="btn btn-secondary">Let's Connect</a>
             </div>
           </div>
-          <div class="highlight-card">
-            <div class="highlight-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            </div>
-            <div class="highlight-info">
-              <h4>Pokhara, Nepal</h4>
-            </div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-            </div>
-            <div class="highlight-info">
-              <h4>Building Through Projects</h4>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="container">
-      <h2 class="section-heading fade-in-element">Skills &amp; Technologies</h2>
-      <div class="skills-grid">
-        
-        <div class="skill-card fade-in-element">
-          <h3>Programming Languages</h3>
-          <div class="pill-container">
-            <span class="pill">JavaScript</span>
-            <span class="pill">Java</span>
-            <span class="pill">C</span>
-            <span class="pill">C++</span>
-            <span class="pill">Dart</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in-element">
-          <h3>Web Technologies</h3>
-          <div class="pill-container">
-            <span class="pill">HTML</span>
-            <span class="pill">CSS</span>
-            <span class="pill">JavaScript</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in-element">
-          <h3>Frameworks</h3>
-          <div class="pill-container">
-            <span class="pill">Flutter</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in-element">
-          <h3>Databases</h3>
-          <div class="pill-container">
-            <span class="pill">MySQL</span>
-            <span class="pill">Supabase</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in-element">
-          <h3>Development Tools</h3>
-          <div class="pill-container">
-            <span class="pill">VS Code</span>
-            <span class="pill">Android Studio</span>
-            <span class="pill">Git</span>
-            <span class="pill">GitHub</span>
-          </div>
-        </div>
-
-        <div class="skill-card fade-in-element">
-          <h3>Core Concepts</h3>
-          <div class="pill-container">
-            <span class="pill">Object-Oriented Programming</span>
-            <span class="pill">Database Management</span>
-            <span class="pill">Data Structures &amp; Algorithms</span>
-            <span class="pill">Problem Solving</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="container">
-      <h2 class="section-heading fade-in-element">Selected Projects</h2>
-      <p class="section-intro fade-in-element">A selection of projects I've built while learning, experimenting, and turning ideas into working applications.</p>
-      
-      <div class="projects-list">
-        
-        <article class="project-card fade-in-element">
-          
-          <div class="project-content">
-            <div>
-              <span class="project-number">PROJECT 01</span>
-              <h3 class="project-title">Yatra Park</h3>
-              <div class="project-category">Flutter Application</div>
-              <p class="project-description">
-                Yatra Park is a Flutter-based Parking Management System designed to simplify parking operations. It features dynamic runtime ticket generation, live QR code scanning, and automated parking fee calculation, bringing key parking workflows into a single application.
-              </p>
-            </div>
-            <div>
-              <div class="project-tags">
-                <span class="project-tag">Dart</span>
-                <span class="project-tag">Flutter</span>
+          <div class="hero-photo-area fade-in-element">
+            <div class="photo-container" id="photo-container" role="group" aria-roledescription="carousel" aria-label="Photos of Aakrist Baniya">
+              <div class="carousel-slides" id="carousel-slides">
+                <img
+                  src="image1.jpg"
+                  alt="Aakrist Baniya in a red blazer beside an illuminated fountain at night"
+                  class="carousel-image is-active"
+                  width="720"
+                  height="960"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+                <img
+                  src="image2.jpg"
+                  alt="Aakrist Baniya in a cream check blazer and sunglasses in front of a carved red wooden door"
+                  class="carousel-image"
+                  width="720"
+                  height="960"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <img
+                  src="image3.jpg"
+                  alt="Aakrist Baniya in a tan jacket and sunglasses seated in front of a red mural"
+                  class="carousel-image"
+                  width="720"
+                  height="960"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
               </div>
-              <a href="https://github.com/Aakrist8/Yatra_Park" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                View on GitHub
+
+              <div class="carousel-dots" id="carousel-dots">
+                <button type="button" class="dot active" aria-label="Show photo 1" aria-current="true"></button>
+                <button type="button" class="dot" aria-label="Show photo 2"></button>
+                <button type="button" class="dot" aria-label="Show photo 3"></button>
+              </div>
+
+              <button type="button" class="carousel-toggle" id="carousel-toggle" aria-label="Pause automatic slideshow" aria-pressed="false">
+                <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect></svg>
+                <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-heading fade-in-element">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text fade-in-element">
+            <p>
+              I'm a Software Engineering student passionate about building practical and user-friendly digital solutions. I enjoy working with technologies like Flutter, JavaScript, Java, C++, and SQL, and I'm always exploring new ideas through personal projects. I'm focused on continuously improving my skills and turning ideas into useful applications.
+            </p>
+          </div>
+          <div class="about-highlights fade-in-element">
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+              <div class="highlight-info">
+                <h3>Software Engineering Student</h3>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="highlight-info">
+                <h3>Pokhara, Nepal</h3>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <div class="highlight-info">
+                <h3>Building Through Projects</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-heading fade-in-element">Skills &amp; Technologies</h2>
+        <div class="skills-grid">
+
+          <div class="skill-card fade-in-element">
+            <h3>Programming Languages</h3>
+            <div class="pill-container">
+              <span class="pill">JavaScript</span>
+              <span class="pill">Java</span>
+              <span class="pill">C</span>
+              <span class="pill">C++</span>
+              <span class="pill">Dart</span>
+            </div>
+          </div>
+
+          <div class="skill-card fade-in-element">
+            <h3>Web Technologies</h3>
+            <div class="pill-container">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card fade-in-element">
+            <h3>Frameworks</h3>
+            <div class="pill-container">
+              <span class="pill">Flutter</span>
+            </div>
+          </div>
+
+          <div class="skill-card fade-in-element">
+            <h3>Databases</h3>
+            <div class="pill-container">
+              <span class="pill">MySQL</span>
+              <span class="pill">Supabase</span>
+            </div>
+          </div>
+
+          <div class="skill-card fade-in-element">
+            <h3>Development Tools</h3>
+            <div class="pill-container">
+              <span class="pill">VS Code</span>
+              <span class="pill">Android Studio</span>
+              <span class="pill">Git</span>
+              <span class="pill">GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-card fade-in-element">
+            <h3>Core Concepts</h3>
+            <div class="pill-container">
+              <span class="pill">Object-Oriented Programming</span>
+              <span class="pill">Database Management</span>
+              <span class="pill">Data Structures &amp; Algorithms</span>
+              <span class="pill">Problem Solving</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-heading fade-in-element">Selected Projects</h2>
+        <p class="section-intro fade-in-element">A selection of projects I've built while learning, experimenting, and turning ideas into working applications.</p>
+
+        <div class="projects-list">
+
+          <!-- Project 01: Yatra Park -->
+          <article class="project-card fade-in-element">
+            <div class="project-visual project-visual--parking" aria-hidden="true">
+              <div class="project-mockup mockup">
+                <div class="mockup-head"><span class="mockup-dot"></span>Yatra Park</div>
+                <div class="mockup-ticket">
+                  <svg class="mockup-qr" viewBox="0 0 76 76" focusable="false">
+                    <rect width="76" height="76" rx="8" fill="#F7F5F0"></rect>
+                    <g fill="#252525">
+                      <rect x="8" y="8" width="18" height="18"></rect>
+                      <rect x="11" y="11" width="12" height="12" fill="#F7F5F0"></rect>
+                      <rect x="14" y="14" width="6" height="6"></rect>
+                      <rect x="50" y="8" width="18" height="18"></rect>
+                      <rect x="53" y="11" width="12" height="12" fill="#F7F5F0"></rect>
+                      <rect x="56" y="14" width="6" height="6"></rect>
+                      <rect x="8" y="50" width="18" height="18"></rect>
+                      <rect x="11" y="53" width="12" height="12" fill="#F7F5F0"></rect>
+                      <rect x="14" y="56" width="6" height="6"></rect>
+                      <rect x="32" y="8" width="5" height="5"></rect>
+                      <rect x="40" y="8" width="5" height="5"></rect>
+                      <rect x="32" y="16" width="5" height="5"></rect>
+                      <rect x="40" y="24" width="5" height="5"></rect>
+                      <rect x="32" y="32" width="5" height="5"></rect>
+                      <rect x="40" y="32" width="5" height="5"></rect>
+                      <rect x="48" y="32" width="5" height="5"></rect>
+                      <rect x="8" y="32" width="5" height="5"></rect>
+                      <rect x="16" y="32" width="5" height="5"></rect>
+                      <rect x="24" y="40" width="5" height="5"></rect>
+                      <rect x="32" y="48" width="5" height="5"></rect>
+                      <rect x="40" y="48" width="5" height="5"></rect>
+                      <rect x="48" y="40" width="5" height="5"></rect>
+                      <rect x="56" y="48" width="5" height="5"></rect>
+                      <rect x="63" y="40" width="5" height="5"></rect>
+                      <rect x="63" y="56" width="5" height="5"></rect>
+                      <rect x="32" y="63" width="5" height="5"></rect>
+                      <rect x="40" y="63" width="5" height="5"></rect>
+                      <rect x="48" y="63" width="5" height="5"></rect>
+                    </g>
+                  </svg>
+                  <div class="mockup-lines">
+                    <span class="mockup-line w-75"></span>
+                    <span class="mockup-line w-45"></span>
+                    <span class="mockup-line w-60"></span>
+                    <span class="mockup-chip">Ticket · Active</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div>
+                <span class="project-number">PROJECT 01</span>
+                <h3 class="project-title">Yatra Park</h3>
+                <div class="project-category">Flutter Application</div>
+                <p class="project-description">
+                  Yatra Park is a Flutter-based Parking Management System designed to simplify parking operations. It features dynamic runtime ticket generation, live QR code scanning, and automated parking fee calculation, bringing key parking workflows into a single application.
+                </p>
+              </div>
+              <div>
+                <div class="project-tags">
+                  <span class="project-tag">Dart</span>
+                  <span class="project-tag">Flutter</span>
+                </div>
+                <a href="https://github.com/Aakrist8/Yatra_Park" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Gaffer -->
+          <article class="project-card fade-in-element">
+            <div class="project-visual project-visual--gaffer" aria-hidden="true">
+              <svg class="gaffer-pitch" viewBox="0 0 340 210" focusable="false">
+                <rect width="340" height="210" rx="14" fill="#1F2921"></rect>
+                <rect x="112" y="18" width="116" height="174" rx="4" fill="none" stroke="#415646" stroke-width="1.5"></rect>
+                <line x1="112" y1="105" x2="228" y2="105" stroke="#415646" stroke-width="1.5"></line>
+                <circle cx="170" cy="105" r="16" fill="none" stroke="#415646" stroke-width="1.5"></circle>
+                <rect x="144" y="18" width="52" height="24" fill="none" stroke="#415646" stroke-width="1.5"></rect>
+                <rect x="144" y="168" width="52" height="24" fill="none" stroke="#415646" stroke-width="1.5"></rect>
+                <g fill="#C9F26B">
+                  <circle cx="170" cy="182" r="4.5"></circle>
+                  <circle cx="128" cy="148" r="4.5"></circle>
+                  <circle cx="156" cy="152" r="4.5"></circle>
+                  <circle cx="184" cy="152" r="4.5"></circle>
+                  <circle cx="212" cy="148" r="4.5"></circle>
+                  <circle cx="140" cy="112" r="4.5"></circle>
+                  <circle cx="170" cy="120" r="4.5"></circle>
+                  <circle cx="200" cy="112" r="4.5"></circle>
+                  <circle cx="130" cy="70" r="4.5"></circle>
+                  <circle cx="170" cy="60" r="4.5"></circle>
+                  <circle cx="210" cy="70" r="4.5"></circle>
+                </g>
+                <g font-family="Inter, Arial, sans-serif">
+                  <text x="20" y="44" fill="#F3F1EA" font-size="10" font-weight="700" letter-spacing="1.6">DRAFT</text>
+                  <text x="20" y="60" fill="#8FA68E" font-size="9">4 – 3 – 3</text>
+                  <text x="20" y="132" fill="#8FA68E" font-size="8.5" letter-spacing="0.8">CHEMISTRY</text>
+                  <rect x="20" y="142" width="70" height="6" rx="3" fill="#33443A"></rect>
+                  <rect x="20" y="142" width="49" height="6" rx="3" fill="#C9F26B"></rect>
+                  <text x="252" y="44" fill="#8FA68E" font-size="8.5" letter-spacing="0.8">ROUND</text>
+                  <text x="252" y="64" fill="#F3F1EA" font-size="15" font-weight="700">FINAL</text>
+                  <rect x="252" y="80" width="66" height="22" rx="11" fill="#2E3B32"></rect>
+                  <text x="263" y="95" fill="#C9F26B" font-size="9" font-weight="600">LIVE SIM</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-content">
+              <div>
+                <span class="project-number">PROJECT 02</span>
+                <h3 class="project-title">Gaffer</h3>
+                <div class="project-category">Multiplayer Football Game · Flutter &amp; Supabase</div>
+                <p class="project-description">
+                  Gaffer is a multiplayer football game for web and mobile where friends draft all-time XIs from legendary clubs, build chemistry around a chosen manager, chase club-roulette picks, and battle in server-simulated knockout tournaments with extra time and penalties — powered by Flutter, Dart, and Supabase.
+                </p>
+              </div>
+              <div>
+                <div class="project-tags">
+                  <span class="project-tag">Flutter</span>
+                  <span class="project-tag">Dart</span>
+                  <span class="project-tag">Supabase</span>
+                </div>
+                <a href="https://github.com/Aakrist8/gaffer" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Dental Management System (full-width card) -->
+          <article class="project-card project-card--wide fade-in-element">
+            <div class="project-visual project-visual--dental" aria-hidden="true">
+              <div class="project-mockup mockup">
+                <div class="mockup-head"><span class="mockup-dot"></span>Dental Clinic · Today</div>
+                <div class="mockup-rows">
+                  <div class="mockup-row">
+                    <span class="mockup-avatar"></span>
+                    <span class="mockup-line w-60"></span>
+                    <span class="mockup-time">09:30</span>
+                  </div>
+                  <div class="mockup-row">
+                    <span class="mockup-avatar"></span>
+                    <span class="mockup-line w-45"></span>
+                    <span class="mockup-time">10:15</span>
+                  </div>
+                  <div class="mockup-row">
+                    <span class="mockup-avatar"></span>
+                    <span class="mockup-line w-70"></span>
+                    <span class="mockup-time">11:00</span>
+                  </div>
+                  <div class="mockup-row">
+                    <span class="mockup-avatar"></span>
+                    <span class="mockup-line w-45"></span>
+                    <span class="mockup-time">11:45</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div>
+                <span class="project-number">PROJECT 03</span>
+                <h3 class="project-title">Dental Management System</h3>
+                <div class="project-category">Java Application</div>
+                <p class="project-description">
+                  Dental Management System is a Java-based application designed to organize the day-to-day operations of a dental clinic. It helps manage appointments, doctors, patient-related information, and other essential clinic operations through a centralized management system.
+                </p>
+              </div>
+              <div>
+                <div class="project-tags">
+                  <span class="project-tag">Java</span>
+                </div>
+                <a href="https://github.com/Aakrist8/Dental-Managment-System" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2 class="section-heading fade-in-element">Education</h2>
+        <div class="timeline">
+
+          <div class="timeline-item current fade-in-element">
+            <div class="timeline-indicator"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge">Current Education</span>
+              <h3 class="timeline-degree">Software Engineering</h3>
+              <div class="timeline-institution">Gandaki College of Engineering and Science</div>
+              <div class="timeline-period">3rd Year — Currently Studying</div>
+            </div>
+          </div>
+
+          <div class="timeline-item fade-in-element">
+            <div class="timeline-indicator"></div>
+            <div class="timeline-card">
+              <h3 class="timeline-degree">+2 / Higher Secondary Education</h3>
+              <div class="timeline-institution">Gandaki Boarding School</div>
+              <div class="timeline-period">2022 – 2024</div>
+            </div>
+          </div>
+
+          <div class="timeline-item fade-in-element">
+            <div class="timeline-indicator"></div>
+            <div class="timeline-card">
+              <h3 class="timeline-degree">SEE / Grade 10</h3>
+              <div class="timeline-institution">Gandaki Boarding School</div>
+              <div class="timeline-period">Completed in 2022</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info fade-in-element">
+            <h2 class="section-heading">Let's build something useful.</h2>
+            <p>Have an idea, project, or opportunity? Feel free to get in touch. I'm always interested in learning, building, and exploring new ideas.</p>
+
+            <div class="contact-links">
+              <a href="mailto:baniyaaakrist6@gmail.com" class="contact-link-item">
+                <div class="contact-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <span>baniyaaakrist6@gmail.com</span>
+              </a>
+
+              <a href="https://github.com/Aakrist8" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/aakrist-baniya-1a07a13a5/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <span>LinkedIn</span>
+              </a>
+
+              <a href="https://www.instagram.com/not_aakrist/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </div>
+                <span>Instagram</span>
               </a>
             </div>
           </div>
-        </article>
 
-        <article class="project-card fade-in-element">
-          
-          <div class="project-content">
-            <div>
-              <span class="project-number">PROJECT 02</span>
-              <h3 class="project-title">Dental Management System</h3>
-              <div class="project-category">Java Application</div>
-              <p class="project-description">
-                Dental Management System is a Java-based application designed to organize the day-to-day operations of a dental clinic. It helps manage appointments, doctors, patient-related information, and other essential clinic operations through a centralized management system.
-              </p>
-            </div>
-            <div>
-              <div class="project-tags">
-                <span class="project-tag">Java</span>
+          <div class="contact-form fade-in-element">
+            <form id="portfolio-form" action="https://formsubmit.co/ajax/baniyaaakrist6@gmail.com" method="POST">
+              <!-- FormSubmit settings -->
+              <input type="hidden" name="_subject" value="New message from your portfolio" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
+
+              <!-- Honeypot: hidden from people, tempting to bots -->
+              <div class="form-honeypot" aria-hidden="true">
+                <label for="_honey">Leave this field empty</label>
+                <input type="text" id="_honey" name="_honey" tabindex="-1" autocomplete="off" />
               </div>
-              <a href="https://github.com/Aakrist8/Dental-Managment-System" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                View on GitHub
-              </a>
-            </div>
-          </div>
-        </article>
 
-      </div>
-    </div>
-  </section>
-
-  <section id="education">
-    <div class="container">
-      <h2 class="section-heading fade-in-element">Education</h2>
-      <div class="timeline">
-        
-        <div class="timeline-item current fade-in-element">
-          <div class="timeline-indicator"></div>
-          <div class="timeline-card">
-            <span class="timeline-badge">Current Education</span>
-            <h3 class="timeline-degree">Software Engineering</h3>
-            <div class="timeline-institution">Gandaki College of Engineering and Science</div>
-            <div class="timeline-period">3rd Year — Currently Studying</div>
-          </div>
-        </div>
-
-        <div class="timeline-item fade-in-element">
-          <div class="timeline-indicator"></div>
-          <div class="timeline-card">
-            <h3 class="timeline-degree">+2 / Higher Secondary Education</h3>
-            <div class="timeline-institution">Gandaki Boarding School</div>
-            <div class="timeline-period">2022 – 2024</div>
-          </div>
-        </div>
-
-        <div class="timeline-item fade-in-element">
-          <div class="timeline-indicator"></div>
-          <div class="timeline-card">
-            <h3 class="timeline-degree">SEE / Grade 10</h3>
-            <div class="timeline-institution">Gandaki Boarding School</div>
-            <div class="timeline-period">Completed in 2022</div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="container">
-      <div class="contact-grid">
-        <div class="contact-info fade-in-element">
-          <h2 class="section-heading">Let's build something useful.</h2>
-          <p>Have an idea, project, or opportunity? Feel free to get in touch. I'm always interested in learning, building, and exploring new ideas.</p>
-          
-          <div class="contact-links">
-            <a href="mailto:baniyaaakrist6@gmail.com" class="contact-link-item">
-              <div class="contact-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" class="form-control" required autocomplete="name" placeholder="Your Name" />
               </div>
-              <span>baniyaaakrist6@gmail.com</span>
-            </a>
-
-            <a href="https://github.com/Aakrist8" target="_blank" rel="noopener noreferrer" class="contact-link-item">
-              <div class="contact-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" class="form-control" required autocomplete="email" placeholder="your.email@example.com" />
               </div>
-              <span>GitHub</span>
-            </a>
-
-            <a href="https://www.linkedin.com/in/aakrist-baniya-1a07a13a5/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
-              <div class="contact-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" class="form-control" required placeholder="Write your message here..."></textarea>
               </div>
-              <span>LinkedIn</span>
-            </a>
-
-            <a href="https://www.instagram.com/not_aakrist/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
-              <div class="contact-icon-box">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-              </div>
-              <span>Instagram</span>
-            </a>
+              <button type="submit" id="form-submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
           </div>
-        </div>
-
-        <div class="contact-form fade-in-element">
-          <form id="portfolio-form" action="#" method="POST">
-            <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" class="form-control" required placeholder="Your Name" />
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" class="form-control" required placeholder="your.email@example.com" />
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" class="form-control" required placeholder="Write your message here..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-          </form>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+  </main>
 
   <footer>
     <div class="footer-container">
@@ -338,16 +571,16 @@
 
       <div class="social-icons">
         <a href="https://github.com/Aakrist8" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
         </a>
         <a href="https://www.linkedin.com/in/aakrist-baniya-1a07a13a5/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
         </a>
         <a href="https://www.instagram.com/not_aakrist/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
         </a>
         <a href="mailto:baniyaaakrist6@gmail.com" class="social-icon" aria-label="Email">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
         </a>
       </div>
 
